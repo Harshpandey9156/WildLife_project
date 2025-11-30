@@ -1,0 +1,352 @@
+[
+  {
+    "ID": 1,
+    "Common_Name": "Amur Leopard",
+    "Scientific_Name": "Panthera pardus orientalis",
+    "Status_IUCN": "CR",
+    "Full_Status_Name": "Critically Endangered",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Poaching & Habitat Loss",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Amur_Leopard_by_David_Barrie.jpg"
+  },
+  {
+    "ID": 2,
+    "Common_Name": "Black Rhino",
+    "Scientific_Name": "Diceros bicornis",
+    "Status_IUCN": "CR",
+    "Full_Status_Name": "Critically Endangered",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Poaching for Horn",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Black_rhinoceros_%28Diceros_bicornis%29_in_Etosha_National_Park%2C_Namibia.jpg/800px-Black_rhinoceros_%28Diceros_bicornis%29_in_Etosha_National_Park%2C_Namibia.jpg"
+  },
+  {
+    "ID": 3,
+    "Common_Name": "Bornean Orangutan",
+    "Scientific_Name": "Pongo pygmaeus",
+    "Status_IUCN": "CR",
+    "Full_Status_Name": "Critically Endangered",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Habitat Loss (Palm Oil)",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Pongo_pygmaeus_Zoo_Prague.jpg/800px-Pongo_pygmaeus_Zoo_Prague.jpg"
+  },
+  {
+    "ID": 4,
+    "Common_Name": "Saiga Antelope",
+    "Scientific_Name": "Saiga tatarica",
+    "Status_IUCN": "CR",
+    "Full_Status_Name": "Critically Endangered",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Hunting & Disease",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Saiga_tatarica_tatarica_in_Kazakhstan_2011.jpg/800px-Saiga_tatarica_tatarica_in_Kazakhstan_2011.jpg"
+  },
+  {
+    "ID": 5,
+    "Common_Name": "Hawksbill Sea Turtle",
+    "Scientific_Name": "Eretmochelys imbricata",
+    "Status_IUCN": "CR",
+    "Full_Status_Name": "Critically Endangered",
+    "Taxonomic_Group": "Reptiles",
+    "Primary_Threat": "Illegal Trade (Shells) & Bycatch",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Hawksbill_sea_turtle_%28Eretmochelys_imbricata%29_at_the_Great_Barrier_Reef%2C_Australia.jpg/800px-Hawksbill_sea_turtle_%28Eretmochelys_imbricata%29_at_the_Great_Barrier_Reef%2C_Australia.jpg"
+  },
+  {
+    "ID": 6,
+    "Common_Name": "Vaquita",
+    "Scientific_Name": "Phocoena sinus",
+    "Status_IUCN": "CR",
+    "Full_Status_Name": "Critically Endangered",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Illegal Fishing (Bycatch)",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Vaquita_with_calf.png/800px-Vaquita_with_calf.png"
+  },
+  {
+    "ID": 7,
+    "Common_Name": "Philippine Eagle",
+    "Scientific_Name": "Pithecophaga jefferyi",
+    "Status_IUCN": "CR",
+    "Full_Status_Name": "Critically Endangered",
+    "Taxonomic_Group": "Birds",
+    "Primary_Threat": "Habitat Destruction & Hunting",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Philippine_Eagle_%28Pithecophaga_jefferyi%29.jpg/800px-Philippine_Eagle_%28Pithecophaga_jefferyi%29.jpg"
+  },
+  {
+    "ID": 8,
+    "Common_Name": "Javan Rhino",
+    "Scientific_Name": "Rhinoceros sondaicus",
+    "Status_IUCN": "CR",
+    "Full_Status_Name": "Critically Endangered",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Poaching & Disease",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Javan_rhino.jpg/800px-Javan_rhino.jpg"
+  },
+  {
+    "ID": 9,
+    "Common_Name": "Axolotl",
+    "Scientific_Name": "Ambystoma mexicanum",
+    "Status_IUCN": "CR",
+    "Full_Status_Name": "Critically Endangered",
+    "Taxonomic_Group": "Amphibians",
+    "Primary_Threat": "Habitat Loss & Pollution",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Axolotl_in_mexico_city.jpg/800px-Axolotl_in_mexico_city.jpg"
+  },
+  {
+    "ID": 10,
+    "Common_Name": "Bluefin Tuna (Southern)",
+    "Scientific_Name": "Thunnus maccoyii",
+    "Status_IUCN": "CR",
+    "Full_Status_Name": "Critically Endangered",
+    "Taxonomic_Group": "Fishes",
+    "Primary_Threat": "Severe Overfishing",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Southern_Bluefin_Tuna.jpg/800px-Southern_Bluefin_Tuna.jpg"
+  },
+  {
+    "ID": 11,
+    "Common_Name": "Mountain Gorilla",
+    "Scientific_Name": "Gorilla beringei beringei",
+    "Status_IUCN": "EN",
+    "Full_Status_Name": "Endangered",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Habitat Loss & Civil Unrest",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Mountain_Gorilla_Rwanda_002.jpg/800px-Mountain_Gorilla_Rwanda_002.jpg"
+  },
+  {
+    "ID": 12,
+    "Common_Name": "Blue Whale",
+    "Scientific_Name": "Balaenoptera musculus",
+    "Status_IUCN": "EN",
+    "Full_Status_Name": "Endangered",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Ship Strikes & Noise Pollution",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Blue_Whale_002.jpg/800px-Blue_Whale_002.jpg"
+  },
+  {
+    "ID": 13,
+    "Common_Name": "African Wild Dog",
+    "Scientific_Name": "Lycaon pictus",
+    "Status_IUCN": "EN",
+    "Full_Status_Name": "Endangered",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Habitat Fragmentation & Disease",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/African_wild_dog_%28Lycaon_pictus%29.jpg/800px-African_wild_dog_%28Lycaon_pictus%29.jpg"
+  },
+  {
+    "ID": 14,
+    "Common_Name": "Red Panda",
+    "Scientific_Name": "Ailurus fulgens",
+    "Status_IUCN": "EN",
+    "Full_Status_Name": "Endangered",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Habitat Loss & Poaching",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Red_Panda_at_Woodland_Park_Zoo.jpg/800px-Red_Panda_at_Woodland_Park_Zoo.jpg"
+  },
+  {
+    "ID": 15,
+    "Common_Name": "Whale Shark",
+    "Scientific_Name": "Rhincodon typus",
+    "Status_IUCN": "EN",
+    "Full_Status_Name": "Endangered",
+    "Taxonomic_Group": "Fishes",
+    "Primary_Threat": "Bycatch & Targeted Fishing",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Whale_Shark_at_Georgia_Aquarium.jpg/800px-Whale_Shark_at_Georgia_Aquarium.jpg"
+  },
+  {
+    "ID": 16,
+    "Common_Name": "Asian Elephant",
+    "Scientific_Name": "Elephas maximus",
+    "Status_IUCN": "EN",
+    "Full_Status_Name": "Endangered",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Habitat Loss & Human Conflict",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Elephas_maximus_kashin.jpg/800px-Elephas_maximus_kashin.jpg"
+  },
+  {
+    "ID": 17,
+    "Common_Name": "Komodo Dragon",
+    "Scientific_Name": "Varanus komodoensis",
+    "Status_IUCN": "EN",
+    "Full_Status_Name": "Endangered",
+    "Taxonomic_Group": "Reptiles",
+    "Primary_Threat": "Climate Change & Habitat Loss",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Komodo_dragon_at_Komodo_National_Park_%28cropped%29.jpg/800px-Komodo_dragon_at_Komodo_National_Park_%28cropped%29.jpg"
+  },
+  {
+    "ID": 18,
+    "Common_Name": "Chimpanzee",
+    "Scientific_Name": "Pan troglodytes",
+    "Status_IUCN": "EN",
+    "Full_Status_Name": "Endangered",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Bushmeat Trade & Habitat Loss",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Chimpanzee_face.jpg/800px-Chimpanzee_face.jpg"
+  },
+  {
+    "ID": 19,
+    "Common_Name": "African Grey Parrot",
+    "Scientific_Name": "Psittacus erithacus",
+    "Status_IUCN": "EN",
+    "Full_Status_Name": "Endangered",
+    "Taxonomic_Group": "Birds",
+    "Primary_Threat": "Illegal Pet Trade",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/African_Grey_Parrot_Timneh.jpg/800px-African_Grey_Parrot_Timneh.jpg"
+  },
+  {
+    "ID": 20,
+    "Common_Name": "Golden Lion Tamarin",
+    "Scientific_Name": "Leontopithecus rosalia",
+    "Status_IUCN": "EN",
+    "Full_Status_Name": "Endangered",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Habitat Loss",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Golden_lion_tamarin_face.jpg/800px-Golden_lion_tamarin_face.jpg"
+  },
+  {
+    "ID": 21,
+    "Common_Name": "Giant Panda",
+    "Scientific_Name": "Ailuropoda melanoleuca",
+    "Status_IUCN": "VU",
+    "Full_Status_Name": "Vulnerable",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Habitat Fragmentation",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Giant_Panda_in_China.JPG/800px-Giant_Panda_in_China.JPG"
+  },
+  {
+    "ID": 22,
+    "Common_Name": "Snow Leopard",
+    "Scientific_Name": "Panthera uncia",
+    "Status_IUCN": "VU",
+    "Full_Status_Name": "Vulnerable",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Poaching & Climate Change",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Snow_Leopard_in_Captivity.jpg/800px-Snow_Leopard_in_Captivity.jpg"
+  },
+  {
+    "ID": 23,
+    "Common_Name": "Polar Bear",
+    "Scientific_Name": "Ursus maritimus",
+    "Status_IUCN": "VU",
+    "Full_Status_Name": "Vulnerable",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Climate Change (Sea Ice Loss)",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Polar_Bear_at_San_Diego_Zoo.JPG/800px-Polar_Bear_at_San_Diego_Zoo.JPG"
+  },
+  {
+    "ID": 24,
+    "Common_Name": "Dugong",
+    "Scientific_Name": "Dugong dugon",
+    "Status_IUCN": "VU",
+    "Full_Status_Name": "Vulnerable",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Coastal Development & Bycatch",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Dugong_australis_Mamanuca_Fiji.jpg/800px-Dugong_australis_Mamanuca_Fiji.jpg"
+  },
+  {
+    "ID": 25,
+    "Common_Name": "Great White Shark",
+    "Scientific_Name": "Carcharodon carcharias",
+    "Status_IUCN": "VU",
+    "Full_Status_Name": "Vulnerable",
+    "Taxonomic_Group": "Fishes",
+    "Primary_Threat": "Bycatch & Overfishing",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Great_White_Shark_%28Carcharodon_carcharias%29.jpg/800px-Great_White_Shark_%28Carcharodon_carcharias%29.jpg"
+  },
+  {
+    "ID": 26,
+    "Common_Name": "Indian Rhinoceros",
+    "Scientific_Name": "Rhinoceros unicornis",
+    "Status_IUCN": "VU",
+    "Full_Status_Name": "Vulnerable",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Poaching & Habitat Loss",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Rhinoceros_unicornis.jpg/800px-Rhinoceros_unicornis.jpg"
+  },
+  {
+    "ID": 27,
+    "Common_Name": "Cheetah",
+    "Scientific_Name": "Acinonyx jubatus",
+    "Status_IUCN": "VU",
+    "Full_Status_Name": "Vulnerable",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Habitat Loss & Human Conflict",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Cheetah_at_Serengeti.jpg/800px-Cheetah_at_Serengeti.jpg"
+  },
+  {
+    "ID": 28,
+    "Common_Name": "Sperm Whale",
+    "Scientific_Name": "Physeter macrocephalus",
+    "Status_IUCN": "VU",
+    "Full_Status_Name": "Vulnerable",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Bycatch & Noise Pollution",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Sperm_whale_ocean.jpg/800px-Sperm_whale_ocean.jpg"
+  },
+  {
+    "ID": 29,
+    "Common_Name": "Wandering Albatross",
+    "Scientific_Name": "Diomedea exulans",
+    "Status_IUCN": "VU",
+    "Full_Status_Name": "Vulnerable",
+    "Taxonomic_Group": "Birds",
+    "Primary_Threat": "Bycatch (Longline fishing)",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Wandering_Albatross_at_sea.jpg/800px-Wandering_Albatross_at_sea.jpg"
+  },
+  {
+    "ID": 30,
+    "Common_Name": "Giant Manta Ray",
+    "Scientific_Name": "Mobula birostris",
+    "Status_IUCN": "VU",
+    "Full_Status_Name": "Vulnerable",
+    "Taxonomic_Group": "Fishes",
+    "Primary_Threat": "Overfishing (Gill Plates)",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Manta_birostris_cropped.jpg/800px-Manta_birostris_cropped.jpg"
+  },
+  {
+    "ID": 31,
+    "Common_Name": "African Lion",
+    "Scientific_Name": "Panthera leo",
+    "Status_IUCN": "VU",
+    "Full_Status_Name": "Vulnerable",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Habitat Loss & Human-Wildlife Conflict",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Lion_waiting_in_Namibia.jpg/800px-Lion_waiting_in_Namibia.jpg"
+  },
+  {
+    "ID": 32,
+    "Common_Name": "Koala",
+    "Scientific_Name": "Phascolarctos cinereus",
+    "Status_IUCN": "EN",
+    "Full_Status_Name": "Endangered",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Habitat Loss, Climate Change & Disease",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Koala_eating_eucalyptus_leaves.jpg/800px-Koala_eating_eucalyptus_leaves.jpg"
+  },
+  {
+    "ID": 33,
+    "Common_Name": "Emperor Penguin",
+    "Scientific_Name": "Aptenodytes forsteri",
+    "Status_IUCN": "NT",
+    "Full_Status_Name": "Near Threatened",
+    "Taxonomic_Group": "Birds",
+    "Primary_Threat": "Climate Change (Sea Ice Loss)",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Emperor_Penguin_Portrait.jpg/800px-Emperor_Penguin_Portrait.jpg"
+  },
+  {
+    "ID": 34,
+    "Common_Name": "Grey Wolf",
+    "Scientific_Name": "Canis lupus",
+    "Status_IUCN": "LC",
+    "Full_Status_Name": "Least Concern",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "Historical Persecution (now recovering)",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Canis_lupus_standing_in_snow.jpg/800px-Canis_lupus_standing_in_snow.jpg"
+  },
+  {
+    "ID": 35,
+    "Common_Name": "Red Fox",
+    "Scientific_Name": "Vulpes vulpes",
+    "Status_IUCN": "LC",
+    "Full_Status_Name": "Least Concern",
+    "Taxonomic_Group": "Mammals",
+    "Primary_Threat": "None (Widespread)",
+    "Image_URL": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Red_Fox_%28Vulpes_vulpes%29_at_the_Denver_Zoo.jpg/800px-Red_Fox_%28Vulpes_vulpes%29_at_the_Denver_Zoo.jpg"
+  }
+]
